@@ -49,7 +49,7 @@
 
      6.1. [Imports and Exports](https://github.com/ccbogel/QualCoder/wiki/6.1.-Imports-and-Exports)
 
-     6.2. [AI Prompt Editing](https://github.com/ccbogel/QualCoder/wiki/6.2.-AI-Prompt-Editing)
+     6.2. [AI Prompt Library](https://github.com/ccbogel/QualCoder/wiki/6.2.-AI-Prompt-Library)
 
 7. __Other Information__
 
