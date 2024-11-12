@@ -37,7 +37,7 @@
 
 5. __Analyzing the Results__
 
-     5.1. [AI Chat](https://github.com/ccbogel/QualCoder/wiki/5.1.-AI-Chat)
+     5.1. [AI chat‐based analysis](https://github.com/ccbogel/QualCoder/wiki/5.1.-AI-chat‐based-analysis)
 
      5.2. [Journals](https://github.com/ccbogel/QualCoder/wiki/5.2.-Journals)
 
@@ -60,4 +60,6 @@
      7.3. [QualCoder Development](https://github.com/ccbogel/QualCoder/wiki/7.3.-QualCoder-Development)
 
      7.4. [SQlite Data Structure](https://github.com/ccbogel/QualCoder/wiki/7.4.-SQlite-Data-Structure)
+
+     7.5. [AI Technical Information](https://github.com/ccbogel/QualCoder/wiki/7.5.-AI-Technical-Information)
 

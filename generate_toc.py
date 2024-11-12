@@ -58,5 +58,5 @@ sidebar_text += generate_sidebar_section("6. __Advanced Options__")
 sidebar_text += generate_sidebar_section("7. __Other Information__")
 
 # 3) Write it to "_Sidebar.md"
-with open('_Sidebar.md', 'w') as outfile:
+with open('_Sidebar.md', 'w', encoding='utf-8') as outfile:
     outfile.write(sidebar_text)
