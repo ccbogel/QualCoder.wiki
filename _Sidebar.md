@@ -37,7 +37,7 @@
 
 5. __Analyzing the Results__
 
-     5.1. [AI chat‐based analysis](https://github.com/ccbogel/QualCoder/wiki/5.1.-AI-chat‐based-analysis)
+     5.1. [AI chat based analysis](https://github.com/ccbogel/QualCoder/wiki/5.1.-AI-chat-based-analysis)
 
      5.2. [Journals](https://github.com/ccbogel/QualCoder/wiki/5.2.-Journals)
 
