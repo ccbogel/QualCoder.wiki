@@ -35,7 +35,7 @@
 
      4.5. [Coding Audio and Video](https://github.com/ccbogel/QualCoder/wiki/4.5.-Coding-Audio-and-Video)
 
-     4.6. [Code Organiser](https://github.com/ccbogel/QualCoder/wiki/4.6.-Code Organiser)
+     4.6. [Code Organiser](https://github.com/ccbogel/QualCoder/wiki/4.6-Code-Organiser)
 
 5. __Analyzing the Results__
 
