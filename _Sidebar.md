@@ -35,6 +35,8 @@
 
      4.5. [Coding Audio and Video](https://github.com/ccbogel/QualCoder/wiki/4.5.-Coding-Audio-and-Video)
 
+     4.6. [Code Organiser](https://github.com/ccbogel/QualCoder/wiki/4.6.-Code Organiser)
+
 5. __Analyzing the Results__
 
      5.1. [AI chat based analysis](https://github.com/ccbogel/QualCoder/wiki/5.1.-AI-chat-based-analysis)
