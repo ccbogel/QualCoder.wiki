@@ -55,7 +55,7 @@
 
 7. __Other Information__
 
-     7.1. [About Me](https://github.com/ccbogel/QualCoder/wiki/7.1.-About-Me)
+     7.1. [About The Developers](https://github.com/ccbogel/QualCoder/wiki/7.1.-About-The-Developers)
 
      7.2. [QualCoder Video Tutorials](https://github.com/ccbogel/QualCoder/wiki/7.2.-QualCoder-Video-Tutorials)
 
