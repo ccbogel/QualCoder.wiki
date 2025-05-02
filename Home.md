@@ -34,7 +34,7 @@ QualCoder is written by an Australian developer in python 3 using Qt for the gra
 
 **QualCoder can be modified.** You can modify and adapt QualCoder to your needs, or if you do not how you ask someone to do it for you, as long as you release your changes to everyone. This also means you can copy the software and give it to your colleagues or students free of charge. It is released from 3.6 and up under the LGPL v3 license.
 
-**QualCoder is a software option to support open science. [UNECO recommendations on open science](https://www.unesco.org/en/open-science?hub=686)
+**QualCoder is a software option to support open science. [UNESCO recommendations on open science](https://www.unesco.org/en/open-science?hub=686)
 
 
 
