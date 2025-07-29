@@ -36,7 +36,7 @@ QualCoder is written by an Australian developer in python 3 using Qt for the gra
 
 **QualCoder is a software option to support open science. [UNESCO recommendations on open science](https://www.unesco.org/en/open-science?hub=686)
 
-**NOTE: Some areas of the wiki will need to be updated since the 3.7 release. A work in progress.**  _3.2_
+**NOTE: Some areas of the wiki will need to be updated since the 3.7 release. A work in progress.** 
 
 ## Collaboration on a Qualcoder project
 
@@ -46,6 +46,8 @@ QualCoder is written by an Australian developer in python 3 using Qt for the gra
 **If you use and like QualCoder please support the development.**
 
 <a href="https://www.buymeacoffee.com/ccbogelB" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+_3.2_
 
 
 
