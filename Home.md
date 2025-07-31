@@ -47,7 +47,7 @@ QualCoder is written by an Australian developer in python 3 using Qt for the gra
 
 <a href="https://www.buymeacoffee.com/ccbogelB" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
-_3.3_
+_4.3_
 
 
 
