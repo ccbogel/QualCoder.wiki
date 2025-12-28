@@ -48,7 +48,7 @@ There is also a Wordpress site for QualCoder at https://qualcoder.wordpress.com/
 
 <a href="https://www.buymeacoffee.com/ccbogelB" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
-_5.3_
+
 
 
 
