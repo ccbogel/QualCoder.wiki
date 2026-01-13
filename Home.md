@@ -1,6 +1,6 @@
 Welcome to the QualCoder wiki!
 
-The documentation in this wiki is for QualCoder version 3.7. This wiki will not be further updated and has been moved to [https://qualcoder-org.github.io/doc/en/](https://qualcoder-org.github.io/doc/en/). The reason is that the newer documentation will allow us to provide instructions in multiple languages, gradually, as translations are done. Please let us know if you can assist in translations.
+The documentation in this wiki is for QualCoder version 3.7. This wiki will not be further updated and has been moved to [https://qualcoder-org.github.io/doc/en/](https://qualcoder-org.github.io/doc/en/). The reason is that the newer documentation website will allow us to provide instructions in multiple languages, gradually, as translations are done. Please let us know if you can assist in translations.
 
 Versions of Qualcoder 3.8 and newer, please read the [https://qualcoder-org.github.io/doc/en/](https://qualcoder-org.github.io/doc/en/).
 
