@@ -1,6 +1,8 @@
 Welcome to the QualCoder wiki!
 
-The wiki covers instructions to install and use the QualCoder qualitative data analysis software. The information here refers to the most recent version of QualCoder.
+The documentation in this wiki is for QualCoder version 3.7. This wiki will not be further updated and has been moved to [https://qualcoder-org.github.io/doc/en/](https://qualcoder-org.github.io/doc/en/). The reason is that the newer documentation will allow us to provide instructions in multiple languages, gradually, as translations are done. Please let us know if you can assist in translations.
+
+Versions of Qualcoder 3.8 and newer, please read the [The documentation](https://qualcoder-org.github.io/doc/en/).
 
 ## What is QualCoder?
 QualCoder is free, open source software for qualitative data analysis. 
